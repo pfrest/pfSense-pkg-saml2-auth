@@ -6,6 +6,7 @@ COPY ./setup.py /app/
 COPY ./README.md /app/
 
 # Install necessary dependencies
+RUN apt-get update && apt-get install -y libatomic1
 RUN python3 -m pip install /app/
 RUN playwright install && playwright install-deps
 
