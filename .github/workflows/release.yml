@@ -50,7 +50,7 @@ jobs:
           snapshot: initial
 
       - name: Release package
-        uses: softprops/action-gh-release@8a0cd651e5b2365bd640854a3fa5dfc70e4875f3 # v3.0.4
+        uses: softprops/action-gh-release@4b16ca36ffa01f3b44351ceb81325d21f48602d5 # v3.1.1
         with:
           files: pfSense-${{ matrix.PFSENSE_VERSION }}-pkg-saml2-auth.pkg
 
@@ -91,7 +91,7 @@ jobs:
           mv ./.phpdoc/build/* ./www/php-docs/
 
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: "./www"
 
